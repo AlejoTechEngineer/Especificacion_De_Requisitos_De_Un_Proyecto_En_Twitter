@@ -19,6 +19,22 @@ Proyecto de desarrollo propio realizado por **Alejandro De Mendoza** como parte 
 
 ---
 
+## Arquitectura
+
+```mermaid
+flowchart TD
+    A[Levantamiento de requisitos - Twitter Features] --> B[Definicion de epicas por dominio]
+    B --> C{Epicas}
+    C --> D[Perfil de usuario]
+    C --> E[Feed y contenido]
+    C --> F[Seguridad]
+    C --> G[Analytics]
+    D & E & F & G --> H[Historias de usuario - GIVEN/WHEN/THEN]
+    H --> I[Estimacion - Story Points]
+    I --> J[Backlog priorizado en Jira]
+    J --> K[README.md - Documentacion del proyecto]
+```
+
 ## Autor
 
 **Alejandro De Mendoza**  
